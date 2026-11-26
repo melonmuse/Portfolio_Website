@@ -2,7 +2,7 @@
 
 **My personal portfolio site, with an introduction, selected projects, and contact details in one place.**
 
-### 🔗 [Visit the site](https://melonmuse.github.io/Portfolio_Website/)
+🔗 [Visit the site](https://melonmuse.github.io/Portfolio_Website/)
 
 
 ## Overview

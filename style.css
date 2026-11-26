@@ -72,6 +72,14 @@ body {
     align-items: center;
 }
 
+section {
+    margin: 20px;
+}
+
+footer {
+    text-align: center;
+}
+
 /* 4. PROJECT DESCRIPTION STYLES */
 a {
     text-decoration: none;
